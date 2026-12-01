@@ -13,3 +13,16 @@ header{
     color: white;
     border-radius: 20px;
 }
+nav{
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+nav>a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    margin-right: 10px;
+}
+nav>a:visited{color: white;font-size: 10px;}
+nav>a:hover{color: rgb(155, 77, 77);font-size: 10px;}
+nav>a:active{color: rgb(250, 0, 0);font-size: 10px;}
