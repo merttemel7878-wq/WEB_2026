@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nullscape Wiki</title>
+<style>
+body {
+  margin: 0;
+  background: #121212;
+  color: #ddd;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  display: flex;
+}
+
+#sol {
+  width: 240px;
+  min-height: 100vh;
+  background: #1a1a1a;
+  border-right: 1px solid #333;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#sol a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+#sol a:hover {
+  color: #9fb4d0;
+}
+
+#sol h4 {
+  color: #888;
+  margin: 20px 0 5px 0;
+}
+
+#ara {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  background: #121212;
+  color: #ddd;
+  border: 1px solid #333;
+}
+
+#icerik {
+  flex: 1;
+  padding: 30px 50px;
+  max-width: 900px;
+}
+
+.sayfa {
+  display: none;
+}
+
+h2 {
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+a {
+  color: #9fb4d0;
+}
+
+.alt {
+  color: #888;
+  font-style: italic;
+}
+
+.kutu {
+  float: right;
+  width: 230px;
+  margin: 0 0 15px 25px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.kutu img {
+  width: 100%;
+}
+
+.satir {
+  border-top: 1px solid #333;
+  padding: 4px 0;
+}
+
+#menubuton {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  body {
+    display: block;
+  }
+  #sol {
+    width: 100%;
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid #333;
+  }
+  #icerik {
+    padding: 20px;
+  }
+  .kutu {
+    float: none;
+    width: auto;
+    margin: 0 0 15px 0;
+  }
+  #menubuton {
+    display: block;
+    margin-top: 10px;
+  }
+  #menu {
+    display: none;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="sol">
+  <h2><a href="#" onclick="goster('anasayfa')">Nullscape Wiki</a></h2>
+  <input id="ara" type="text" placeholder="Wiki'de ara" onkeyup="ara()">
+  <button id="menubuton" onclick="menuAcKapa()">Menü</button>
+
+  <div id="menu">
+    <h4>Yaş'a göre kategori</h4>
+    <a href="#" onclick="goster('5+')">küçük çocuklar için (5+)</a>
+    <a href="#" onclick="goster('12+')">genç çocuklar için(12+)</a>
+    <a href="#" onclick="goster('18+')">yetişkinler için(18+)</a>
+
+    <h4>Popular Oyunlar</h4>
+    <a href="#" onclick="goster('Aksiyon')">Aksiyon</a>
+    <a href="#" onclick="goster('Bilimkurgu')">Bilimkurgu</a>
+    <a href="#" onclick="goster('Hikaye')">Hikaye</a>
+
+    <h4>Canı sıkılanlar için</h4>
+    <a href="#" onclick="goster('doom-in-bloom')">Doom in Bloom</a>
+    <a href="#" onclick="goster('starfall')">Starfall</a>
+  </div>
+</div>
+
+<div id="icerik">
+
+  <!-- ANASAYFA -->
+  <div class="sayfa" id="anasayfa" style="display:block">
+    <h1>Nullscape Wiki</h1>
+    <p class="alt">Proje olarak yapılmış bir site.</p>
+    <p>Buraya oyunun kısa bir tanıtımını yazın. Sol menüden düşmanlar, skyboxlar ve rehberlere ulaşabilirsiniz.</p>
+    <h2>Başlarken</h2>
+    <p>Yeni oyuncular için <a href="#" onclick="goster('yeni-oyuncu')">Yeni oyuncu rehberi</a> sayfasıyla başlayın.</p>
+  </div>
+
+  <!-- REHBERLER -->
+  <div class="sayfa" id="5+">
+    <h1>küçük çocuklar için (5+)</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>
+    <h2>Temel kontroller</h2>
+    <p>Kontrolleri burada açıklayın.</p>
+    <h2>İlk ipuçları</h2>
+    <p>İpuçlarınızı buraya ekleyin.</p>
+  </div>
+
+  <div class="sayfa" id="12+">
+    <h1>genç çocuklar için(12+)</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>
+    <p>Sınıf açıklaması buraya.</p>
+  </div>
+
+  <div class="sayfa" id="18+">
+    <h1>yetişkinler için(18+)</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>
+    <p>Sınıf açıklaması buraya.</p>
+  </div>
+
+  <!-- DUSMANLAR -->
+  <div class="sayfa" id="Aksiyon">
+    <h1>Aksiyon</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>
+    <h2>Genel bakış</h2>
+    <p>oyun bilgisi & konusu.</p>
+    <h2>Nasıl yenilir</h2>
+    <p>Stratejiyi yazın.</p>
+  </div>
+
+  <div class="sayfa" id="Bilimkurgu">
+    <h1>Bilimkurgu</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>    
+    <h2>Genel bakış</h2>
+    <p>oyun bilgisi & konusu.</p>
+    <h2>Nasıl yenilir</h2>
+    <p>Stratejiyi yazın.</p>
+  </div>
+  
+  <div class="sayfa" id="Hikaye">
+    <h1>Hikaye</h1>
+    <p class="alt">bu oyunlar doğrulanmamıştır denemek sizin sorumluluğunuzdadır.</p>
+    <h2>Genel bakış</h2>
+    <p>oyun bilgisi & konusu.</p>
+    <h2>Nasıl yenilir</h2>
+    <p>Stratejiyi yazın.</p>
+  </div>
+
+  <!-- SKYBOXLAR -->
+  <div class="sayfa" id="doom-in-bloom">
+    <h1>Doom in Bloom</h1>
+    <p class="alt">Skybox sayfası örneği.</p>
+    <p>Açıklama ve görsel buraya.</p>
+  </div>
+
+  <div class="sayfa" id="starfall">
+    <h1>Starfall</h1>
+    <p class="alt">Skybox sayfası örneği.</p>
+    <p>Açıklama ve görsel buraya.</p>
+  </div>
+
+</div>
+
+<script>
+// tum sayfalari gizle, sadece istenen sayfayi goster
+function goster(id) {
+  var sayfalar = document.getElementsByClassName("sayfa");
+  for (var i = 0; i < sayfalar.length; i++) {
+    sayfalar[i].style.display = "none";
+  }
+  document.getElementById(id).style.display = "block";
+}
+
+// soldaki menude arama yapar
+function ara() {
+  var kelime = document.getElementById("ara").value.toLowerCase();
+  var linkler = document.getElementById("menu").getElementsByTagName("a");
+  for (var i = 0; i < linkler.length; i++) {
+    var yazi = linkler[i].innerHTML.toLowerCase();
+    if (yazi.indexOf(kelime) == -1) {
+      linkler[i].style.display = "none";
+    } else {
+      linkler[i].style.display = "block";
+    }
+  }
+}
+
+// telefonda menuyu ac kapa
+function menuAcKapa() {
+  var menu = document.getElementById("menu");
+  if (menu.style.display == "block") {
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
