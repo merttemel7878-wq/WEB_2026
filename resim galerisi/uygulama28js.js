@@ -11,5 +11,5 @@ function resmiGoster2(){
 function resmiGoster3(){
     document.getElementById("resim1").style.zIndex = "1";
     document.getElementById("resim2").style.zIndex = "1";
-    document.getElementById("resim3").style.zIndex = "3";
+    document.getElementById("resim3").style.zIndex = "2";
 }
