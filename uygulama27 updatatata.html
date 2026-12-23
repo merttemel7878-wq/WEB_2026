@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const darkModeButton = document.getElementById("darkModeButton");
+            const lightModeButton = document.getElementById("lightModeButton");
+
+            darkModeButton.addEventListener("click", function() {
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+                document.getElementById("modeStatus").textContent = "Current Mode: Dark";
+            });
+
+            lightModeButton.addEventListener("click", function() {
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+                document.getElementById("modeStatus").textContent = "Current Mode: Light";
+            });
+        });    </script>
+</head>
+<body>
+    <button id="darkModeButton">Dark Mode</button>
+    <button id="lightModeButton">Light Mode</button>
+    <span id="modeStatus">Current Mode: Light</span>
+</body>
+</html>
