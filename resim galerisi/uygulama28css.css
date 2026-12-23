@@ -1,0 +1,12 @@
+body {background-color:orange}
+#galeri{
+    position:relative;
+    width:300px;
+    height:300px;
+    margin-bottom:auto;}
+img{
+    width:300px;
+    height:300px;
+    position:absolute;
+    left:0;right:0;
+}
