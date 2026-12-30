@@ -17,5 +17,9 @@
     font-size:30px;
 
 }
+#buton1 active{
+    transform: scale(0.95);
+
+}
 #buton2{}
 #skor{}
