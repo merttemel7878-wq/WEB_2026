@@ -1,6 +1,12 @@
+body {
+            background: linear-gradient(to right, rgb(248, 236, 125) , #cf91e7);
+            font-family: Arial, sans-serif;
+        }
 .yemek{
     width: 200px;
     height: 200px;
     border: 1px solid black;
     border-radius: 10px;
+    background-color: #f5f5f5;
+    margin: auto;
 }
