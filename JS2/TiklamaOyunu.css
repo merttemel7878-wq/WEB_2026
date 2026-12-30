@@ -1,5 +1,12 @@
 .kart{
-    
+            width:400px;
+            height:250px;
+            background-color: rgb(42, 110, 165);
+            border:3px;
+            border-radius:10px;
+            display: block;
+            margin: auto;
+            text-align: center;
 }
 .baslik{}
 #buton1{}
