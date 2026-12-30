@@ -10,6 +10,8 @@
 }
 .baslik{}
 #buton1{
+    height:100px;
+    width:100px;
     border-radius:50px;
     border:1px solid grey;
     font-size:30px;
